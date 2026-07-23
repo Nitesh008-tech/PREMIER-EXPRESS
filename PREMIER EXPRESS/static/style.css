@@ -1,0 +1,759 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+
+/* HEADER */
+
+header {
+    height: 75px;
+    background: #000;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 5%;
+}
+
+header h1 {
+    color: #FFD700;
+    font-size: 32px;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: #FFD700;
+}
+
+
+/* HERO */
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 650px;
+
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* DARK OVERLAY */
+
+.hero::after {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.45);
+}
+
+
+/* HERO TEXT */
+
+.hero-content {
+
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+
+    z-index: 2;
+
+    width: 90%;
+}
+
+.hero-content h2 {
+
+    font-size: 55px;
+
+    color: #FFD700;
+
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+
+    font-size: 28px;
+
+    margin-bottom: 35px;
+}
+
+
+/* BOOK BUTTON */
+
+.button {
+
+    display: inline-block;
+
+    padding: 15px 40px;
+
+    background: #FFD700;
+
+    color: #000;
+
+    text-decoration: none;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    border-radius: 30px;
+}
+
+.button:hover {
+
+    background: white;
+
+}
+
+
+/* ROUTE */
+
+.route {
+
+    text-align: center;
+
+    padding: 70px 10%;
+
+    background: #181818;
+}
+
+.route h2 {
+
+    color: #FFD700;
+
+    font-size: 35px;
+
+    margin-bottom: 25px;
+}
+
+.route p {
+
+    font-size: 20px;
+
+    line-height: 2;
+
+    color: #ddd;
+}
+
+
+/* FOOTER */
+
+footer {
+
+    text-align: center;
+
+    padding: 30px;
+
+    background: #000;
+
+    color: #aaa;
+}
+
+footer p {
+
+    margin: 8px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    header {
+
+        flex-direction: column;
+
+        height: auto;
+
+        padding: 20px;
+    }
+
+    header h1 {
+
+        margin-bottom: 15px;
+
+    }
+
+    nav {
+
+        gap: 15px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+    .hero {
+
+        height: 500px;
+
+    }
+
+    .hero-content h2 {
+
+        font-size: 38px;
+
+    }
+
+    .hero-content p {
+
+        font-size: 20px;
+
+    }
+
+}
+
+/* BOOKING PAGE */
+
+.booking-page {
+
+    max-width: 700px;
+
+    margin: 60px auto;
+
+    padding: 40px;
+
+    background: #181818;
+
+    border-radius: 15px;
+
+}
+
+.booking-page h2 {
+
+    text-align: center;
+
+    color: #FFD700;
+
+    font-size: 40px;
+
+    margin-bottom: 10px;
+
+}
+
+.booking-page > p {
+
+    text-align: center;
+
+    color: #ccc;
+
+    margin-bottom: 35px;
+
+}
+
+.booking-page form {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+.booking-page label {
+
+    margin-top: 18px;
+
+    margin-bottom: 8px;
+
+    color: #FFD700;
+
+    font-weight: bold;
+
+}
+
+.booking-page input,
+.booking-page select {
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    font-size: 16px;
+
+    background: white;
+
+    color: black;
+
+}
+
+.booking-page button {
+
+    margin-top: 30px;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: #FFD700;
+
+    color: black;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+}
+
+.booking-page button:hover {
+
+    background: white;
+
+}
+
+.success-message {
+
+    padding: 15px;
+
+    margin-bottom: 20px;
+
+    background: #1b5e20;
+
+    color: white;
+
+    text-align: center;
+
+    border-radius: 6px;
+
+}
+
+.booking-page {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #181818;
+    border-radius: 15px;
+}
+
+.booking-page h2 {
+    text-align: center;
+    color: #FFD700;
+    margin-bottom: 30px;
+}
+
+.booking-page form {
+    display: flex;
+    flex-direction: column;
+}
+
+.booking-page label {
+    color: #FFD700;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+.booking-page input,
+.booking-page select {
+    padding: 14px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+}
+
+.seats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.seat {
+    margin: 0 !important;
+    color: white !important;
+}
+
+.seat input {
+    display: none;
+}
+
+.seat span {
+    display: block;
+    padding: 12px;
+    text-align: center;
+    background: #333;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.seat input:checked + span {
+    background: #FFD700;
+    color: black;
+}
+
+.seat .booked {
+    background: #777;
+    color: #ccc;
+    cursor: not-allowed;
+}
+
+.booking-page button {
+    margin-top: 30px;
+    padding: 15px;
+    background: #FFD700;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.ticket {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 40px;
+    background: white;
+    color: black;
+    border-radius: 15px;
+}
+
+.ticket h1,
+.ticket h2,
+.ticket h3 {
+    text-align: center;
+    color: #111;
+}
+
+.ticket p {
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+.payment-page {
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 40px;
+    background: #181818;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.payment-page h2 {
+    color: #FFD700;
+    margin-bottom: 30px;
+}
+
+.payment-page p {
+    margin: 15px;
+    font-size: 18px;
+}
+
+.payment-page h3 {
+    color: #FFD700;
+    font-size: 28px;
+    margin: 25px;
+}
+
+#pay-button {
+    padding: 15px 50px;
+    background: #FFD700;
+    color: #000;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#pay-button:hover {
+    background: white;
+}
+
+.paid {
+    color: green;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.confirmed {
+    color: green;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.fleet-page {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.fleet-page h2 {
+    color: #FFD700;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.fleet-intro {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.fleet-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.bus-card {
+    background: #181818;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+.bus-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.bus-card h3 {
+    color: #FFD700;
+    font-size: 25px;
+    margin: 20px 0 10px;
+}
+
+.bus-card p {
+    color: white;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.bus-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.bus-features span {
+    background: #292929;
+    color: white;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+
+    .fleet-container {
+        grid-template-columns: 1fr;
+    }
+
+    .bus-features {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+.routes-page {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.routes-page h2 {
+    color: #FFD700;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.route-intro {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.route-box {
+    max-width: 700px;
+    margin: auto;
+    padding: 30px;
+    background: #181818;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.route-box h3 {
+    color: #FFD700;
+    text-align: center;
+    font-size: 25px;
+}
+
+.route-box h4 {
+    color: #FFD700;
+    font-size: 20px;
+}
+
+.route-box ul {
+    color: white;
+    line-height: 2;
+    font-size: 17px;
+}
+
+.route-line {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #181818;
+    border-radius: 15px;
+    color: white;
+    line-height: 2.5;
+    font-size: 17px;
+}
+
+.route-line span {
+    display: inline-block;
+    margin: 5px;
+}
+
+.book-button {
+    display: inline-block;
+    padding: 15px 40px;
+    background: #FFD700;
+    color: black;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.book-button:hover {
+    background: white;
+}
+
+.timing-box {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #181818;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.timing-box h3 {
+    color: #FFD700;
+    font-size: 25px;
+}
+
+.timing-box p {
+    color: white;
+    font-size: 18px;
+    margin: 15px;
+}
+
+.timing-box strong {
+    color: #FFD700;
+}
+
+.contact-page {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.contact-page h2 {
+    color: #FFD700;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.contact-intro {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.contact-container {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    background: #181818;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.contact-card h3 {
+    color: #FFD700;
+    font-size: 23px;
+}
+
+.contact-card p {
+    color: white;
+    font-size: 16px;
+}
+
+.contact-message {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #181818;
+    border-radius: 15px;
+}
+
+.contact-message h3 {
+    color: #FFD700;
+    font-size: 25px;
+}
+
+.contact-message p {
+    color: white;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+}

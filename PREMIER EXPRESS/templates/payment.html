@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Payment - PREMIER EXPRESS</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>PREMIER EXPRESS</h1>
+
+</header>
+
+
+<section class="payment-page">
+
+<h2>Confirm Your Booking</h2>
+
+<p><b>Booking ID:</b> {{ booking_id }}</p>
+
+<p><b>Passenger:</b> {{ name }}</p>
+
+<p><b>From:</b> {{ boarding }}</p>
+
+<p><b>To:</b> {{ destination }}</p>
+
+<p><b>Date:</b> {{ travel_date }}</p>
+
+<p><b>Seat:</b> {{ seat }}</p>
+
+<h3>Amount: ₹{{ fare }}</h3>
+
+
+<button id="pay-button">
+Pay ₹{{ fare }}
+</button>
+
+</section>
+
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+<script>
+
+var options = {
+
+    "key": "{{ key_id }}",
+
+    "amount": "{{ amount }}",
+
+    "currency": "INR",
+
+    "name": "PREMIER EXPRESS",
+
+    "description": "Bus Ticket Booking",
+
+    "order_id": "{{ order_id }}",
+
+    "handler": function (response) {
+
+        var form = document.createElement("form");
+
+        form.method = "POST";
+
+        form.action = "/payment-success";
+
+
+        var fields = {
+
+            "razorpay_payment_id":
+                response.razorpay_payment_id,
+
+            "razorpay_order_id":
+                response.razorpay_order_id,
+
+            "razorpay_signature":
+                response.razorpay_signature,
+
+            "name":
+                "{{ name }}",
+
+            "phone":
+                "{{ phone }}",
+
+            "boarding":
+                "{{ boarding }}",
+
+            "destination":
+                "{{ destination }}",
+
+            "travel_date":
+                "{{ travel_date }}",
+
+            "seat":
+                "{{ seat }}",
+
+            "fare":
+                "{{ fare }}",
+
+            "booking_id":
+                "{{ booking_id }}"
+
+        };
+
+
+        for (var key in fields) {
+
+            var input =
+                document.createElement("input");
+
+            input.type = "hidden";
+
+            input.name = key;
+
+            input.value = fields[key];
+
+            form.appendChild(input);
+
+        }
+
+
+        document.body.appendChild(form);
+
+        form.submit();
+
+    }
+
+};
+
+
+var rzp =
+    new Razorpay(options);
+
+
+document.getElementById("pay-button")
+.addEventListener("click", function (e) {
+
+    rzp.open();
+
+    e.preventDefault();
+
+});
+
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Booking - PREMIER EXPRESS</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>PREMIER EXPRESS</h1>
+
+<nav>
+
+<a href="/">Home</a>
+<a href="/routes">Routes</a>
+<a href="/fleet">Fleet</a>
+<a href="/booking">Booking</a>
+<a href="/contact">Contact</a>
+
+</nav>
+
+</header>
+
+
+<section class="booking-page">
+
+<h2>Book Your Journey</h2>
+
+<form method="POST">
+
+<label>Passenger Name</label>
+
+<input type="text"
+name="name"
+required>
+
+
+<label>Mobile Number</label>
+
+<input type="tel"
+name="phone"
+required>
+
+
+<label>Boarding Point</label>
+
+<select name="boarding" required>
+
+<option value="">Select Boarding Point</option>
+
+<option>Tiruppur</option>
+
+<option>Avinashi Bypass</option>
+
+<option>Chengapalli</option>
+
+<option>Anantapur</option>
+
+<option>Gooty</option>
+
+<option>Kurnool</option>
+
+<option>Mehdipatnam</option>
+
+<option>Gachibowli</option>
+
+</select>
+
+
+<label>Destination</label>
+
+<select name="destination" required>
+
+<option value="">Select Destination</option>
+
+<option value="Anantapur">
+Anantapur - ₹1100
+</option>
+
+<option value="Gooty">
+Gooty - ₹1200
+</option>
+
+<option value="Kurnool">
+Kurnool - ₹1300
+</option>
+
+<option value="Mehdipatnam">
+Mehdipatnam - ₹1450
+</option>
+
+<option value="Gachibowli">
+Gachibowli - ₹1450
+</option>
+
+<option value="Hyderabad">
+Hyderabad - ₹1500
+</option>
+
+</select>
+
+
+<label>Travel Date</label>
+
+<input type="date"
+name="date"
+required>
+
+
+<label>Select Seat</label>
+
+<div class="seats">
+
+{% for seat in seats %}
+
+<label class="seat">
+
+{% if seat in booked_seats %}
+
+<input type="radio"
+disabled>
+
+<span class="booked">
+{{ seat }}
+</span>
+
+{% else %}
+
+<input type="radio"
+name="seat"
+value="{{ seat }}"
+required>
+
+<span>
+{{ seat }}
+</span>
+
+{% endif %}
+
+</label>
+
+{% endfor %}
+
+</div>
+
+
+<button type="submit">
+Generate Ticket
+</button>
+
+</form>
+
+</section>
+
+</body>
+
+</html>

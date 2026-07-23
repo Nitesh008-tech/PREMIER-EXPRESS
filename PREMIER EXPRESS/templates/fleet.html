@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Fleet - PREMIER EXPRESS</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>PREMIER EXPRESS</h1>
+
+<nav>
+
+<a href="/">Home</a>
+
+<a href="/routes">Routes</a>
+
+<a href="/fleet">Fleet</a>
+
+<a href="/booking">Booking</a>
+
+<a href="/contact">Contact</a>
+
+</nav>
+
+</header>
+
+
+<section class="fleet-page">
+
+<h2>Our Fleet</h2>
+
+<p class="fleet-intro">
+Travel with PREMIER EXPRESS in comfort, safety and style.
+</p>
+
+
+<div class="fleet-container">
+
+
+<div class="bus-card">
+
+<img src="{{ url_for('static', filename='image/bus.jpg') }}"
+alt="PREMIER EXPRESS Bus">
+
+<h3>PREMIER EXPRESS</h3>
+
+<p>
+Our premium long-distance bus service
+connecting Tiruppur and Hyderabad.
+</p>
+
+<div class="bus-features">
+
+<span>❄️ Air Conditioned</span>
+
+<span>💺 Comfortable Seats</span>
+
+<span>🔌 Charging Points</span>
+
+<span>🛡️ Safe Journey</span>
+
+<span>📶 Free Wi-Fi</span>
+
+<span>🧳 Luggage Space</span>
+
+</div>
+
+</div>
+
+
+<div class="bus-card">
+
+<img src="{{ url_for('static', filename='image/bus.jpg') }}"
+alt="PREMIER EXPRESS Luxury Bus">
+
+<h3>PREMIER EXPRESS LUXURY</h3>
+
+<p>
+Premium travel experience with comfortable
+seating and modern facilities.
+</p>
+
+<div class="bus-features">
+
+<span>❄️ Air Conditioned</span>
+
+<span>💺 Luxury Seats</span>
+
+<span>🔌 USB Charging</span>
+
+<span>🛡️ Safety First</span>
+
+<span>📶 Wi-Fi</span>
+
+<span>🧳 Spacious Luggage</span>
+
+</div>
+
+</div>
+
+
+</div>
+
+</section>
+
+</body>
+
+</html>

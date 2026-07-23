@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PREMIER EXPRESS</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>PREMIER EXPRESS</h1>
+
+    <nav>
+
+        <a href="/">Home</a>
+
+        <a href="/routes">Routes</a>
+
+        <a href="/fleet">Fleet</a>
+
+        <a href="/booking">Booking</a>
+
+        <a href="/contact">Contact</a>
+
+    </nav>
+
+</header>
+
+
+<section class="hero">
+
+    <img src="{{ url_for('static', filename='image/bus.jpg') }}"
+         alt="Premier Express Bus">
+
+    <div class="hero-content">
+
+        <h2>Travel in Comfort</h2>
+
+        <p>Tiruppur ⇄ Hyderabad</p>
+
+        <a href="/booking" class="button">
+            Book Ticket
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="route">
+
+    <h2>Our Route</h2>
+
+    <p>
+        Tiruppur → Avinashi Bypass → Chengapalli
+        → Anantapur → Gooty → Kurnool
+        → Mehdipatnam → Gachibowli → Hyderabad
+    </p>
+
+</section>
+
+
+<footer>
+
+    <p>© 2026 PREMIER EXPRESS</p>
+
+    <p>Travel in Comfort. Arrive On Time.</p>
+
+</footer>
+
+</body>
+
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Confirmed Ticket - PREMIER EXPRESS</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="ticket">
+
+<h1>PREMIER EXPRESS</h1>
+
+<h2>CONFIRMED E-TICKET</h2>
+
+<hr>
+
+<p>
+<b>Booking ID:</b>
+{{ booking_id }}
+</p>
+
+<p>
+<b>Passenger:</b>
+{{ name }}
+</p>
+
+<p>
+<b>Mobile:</b>
+{{ phone }}
+</p>
+
+<p>
+<b>Boarding:</b>
+{{ boarding }}
+</p>
+
+<p>
+<b>Destination:</b>
+{{ destination }}
+</p>
+
+<p>
+<b>Travel Date:</b>
+{{ travel_date }}
+</p>
+
+<p>
+<b>Seat:</b>
+{{ seat }}
+</p>
+
+<p>
+<b>Fare:</b>
+₹{{ fare }}
+</p>
+
+<p>
+<b>Payment ID:</b>
+{{ payment_id }}
+</p>
+
+<p class="paid">
+PAYMENT SUCCESSFUL
+</p>
+
+<p class="confirmed">
+BOOKING CONFIRMED
+</p>
+
+<hr>
+
+<p>
+Thank you for booking with PREMIER EXPRESS.
+</p>
+
+</div>
+
+</body>
+
+</html>
